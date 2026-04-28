@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface2: #f5f0e8;
+  --border: rgba(0,0,0,0.07);
+  --text: #1a1207;
+  --muted: #8a7a60;
+  --accent: #b5451b;
+  --accent2: #d4a017;
+  --success: #2d7a3a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.badge-new { background: rgba(181,69,27,0.1); color: var(--accent); }
+.badge-popular { background: rgba(212,160,23,0.15); color: #b8860b; }
+.badge-vegan { background: rgba(45,122,58,0.12); color: var(--success); }
+.badge-spicy { background: rgba(220,38,38,0.1); color: #dc2626; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 0.4s ease forwards; }
